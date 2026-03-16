@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios de belleza: cabello, uñas, pestañas, tratamientos faciales y spa. Precios y reservas.">
+  <title>Servicios | Beauty Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'primary': '#B0324E',
+          'accent': '#D4476E',
+          'dark': '#2C2C2C',
+          'bg-light': '#FDEBED',
+        },
+        fontFamily: { 'elegant': ['Cormorant Garamond', 'Georgia', 'serif'], 'body': ['Lato', 'sans-serif'], },
+      },
+    },
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700&family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-dark text-white/85 font-body antialiased">
+  <header id="navbar" class="navbar fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <nav class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Beauty Studio" class="h-14 md:h-16 w-auto"></a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="services.html" class="nav-link active">Servicios</a></li>
+        <li><a href="gallery.html" class="nav-link">Galería</a></li>
+        <li><a href="team.html" class="nav-link">Nuestro equipo</a></li>
+        <li><a href="contact.html" class="nav-link">Contacto</a></li>
+        <li><a href="contact.html#booking" class="btn-book">Reservar cita</a></li>
+      </ul>
+      <button id="menu-toggle" class="md:hidden p-2 text-white focus:outline-none" aria-label="Abrir menú">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu hidden md:hidden">
+      <ul class="container mx-auto px-4 py-6 space-y-4">
+        <li><a href="index.html" class="block py-2 nav-link-mobile">Inicio</a></li>
+        <li><a href="services.html" class="block py-2 nav-link-mobile active">Servicios</a></li>
+        <li><a href="gallery.html" class="block py-2 nav-link-mobile">Galería</a></li>
+        <li><a href="team.html" class="block py-2 nav-link-mobile">Nuestro equipo</a></li>
+        <li><a href="contact.html" class="block py-2 nav-link-mobile">Contacto</a></li>
+        <li><a href="contact.html#booking" class="block py-2 text-primary font-medium">Reservar cita</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="pt-24 pb-16">
+    <section class="section-alt-bg">
+      <div class="container mx-auto px-4 py-16">
+      <div class="text-center mb-16 scroll-reveal">
+        <span class="section-label">Lo que ofrecemos</span>
+        <h1 class="section-title text-4xl md:text-5xl">Nuestros servicios</h1>
+        <p class="section-subtitle max-w-2xl mx-auto mt-4">De cabello a uñas, pestañas y faciales: descubre nuestros tratamientos de belleza y bienestar.</p>
+      </div>
+
+      <!-- Replace service names, descriptions and prices -->
+      <div class="space-y-20">
+        <article id="hair" class="service-page-block scroll-reveal">
+          <div class="flex flex-col lg:flex-row gap-8 items-center">
+            <div class="lg:w-1/3">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Hair styling service" class="rounded-lg shadow-lg w-full object-cover">
+            </div>
+            <div class="lg:w-2/3">
+              <h2 class="text-2xl font-elegant font-semibold text-primary mb-4">Peinado y cabello</h2>
+              <p class="text-dark/90 mb-6">Cortes, color, balayage, mechas y styling. Trabajamos con tu tipo de cabello para lograr el look que buscas.</p>
+              <ul class="space-y-2 text-dark/80">
+                <li>Corte mujer — $450</li>
+                <li>Corte hombre — $250</li>
+                <li>Color / Mechas — desde $1,200</li>
+                <li>Secado y peinado — $300</li>
+              </ul>
+              <a href="contact.html#booking" class="btn-outline mt-6 inline-block">Reservar este servicio</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="nails" class="service-page-block scroll-reveal">
+          <div class="flex flex-col lg:flex-row-reverse gap-8 items-center">
+            <div class="lg:w-1/3">
+              <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="Nail services" class="rounded-lg shadow-lg w-full object-cover">
+            </div>
+            <div class="lg:w-2/3">
+              <h2 class="text-2xl font-elegant font-semibold text-primary mb-4">Uñas</h2>
+              <p class="text-dark/90 mb-6">Manicura, pedicura, uñas de gel y nail art. Resultados duraderos y una experiencia relajante.</p>
+              <ul class="space-y-2 text-dark/80">
+                <li>Manicura clásica — $250</li>
+                <li>Manicura gel — $350</li>
+                <li>Pedicura — $300</li>
+                <li>Nail art — desde $450</li>
+              </ul>
+              <a href="contact.html#booking" class="btn-outline mt-6 inline-block">Reservar este servicio</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="lashes" class="service-page-block scroll-reveal">
+          <div class="flex flex-col lg:flex-row gap-8 items-center">
+            <div class="lg:w-1/3">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80" alt="Lashes and brows" class="rounded-lg shadow-lg w-full object-cover">
+            </div>
+            <div class="lg:w-2/3">
+              <h2 class="text-2xl font-elegant font-semibold text-primary mb-4">Pestañas y cejas</h2>
+              <p class="text-dark/90 mb-6">Extensiones de pestañas, lifting, perfilado de cejas, tinte y laminado. Potencia tu belleza natural con cuidado experto.</p>
+              <ul class="space-y-2 text-dark/80">
+                <li>Extensiones de pestañas (juego completo) — $1,200</li>
+                <li>Lifting de pestañas — $600</li>
+                <li>Perfilado de cejas — $180</li>
+                <li>Laminado de cejas — $550</li>
+              </ul>
+              <a href="contact.html#booking" class="btn-outline mt-6 inline-block">Reservar este servicio</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="facial" class="service-page-block scroll-reveal">
+          <div class="flex flex-col lg:flex-row-reverse gap-8 items-center">
+            <div class="lg:w-1/3">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed2d5a4?auto=format&fit=crop&w=600&q=80" alt="Facial treatment" class="rounded-lg shadow-lg w-full object-cover">
+            </div>
+            <div class="lg:w-2/3">
+              <h2 class="text-2xl font-elegant font-semibold text-primary mb-4">Tratamientos faciales</h2>
+              <p class="text-dark/90 mb-6">Faciales de limpieza, antienvejecimiento, hidratación y a medida. Skincare profesional para una piel radiante.</p>
+              <ul class="space-y-2 text-dark/80">
+                <li>Facial clásico — $550</li>
+                <li>Facial antienvejecimiento — $900</li>
+                <li>Limpieza profunda — $500</li>
+                <li>Facial a medida — desde $1,100</li>
+              </ul>
+              <a href="contact.html#booking" class="btn-outline mt-6 inline-block">Reservar este servicio</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="spa" class="service-page-block scroll-reveal">
+          <div class="flex flex-col lg:flex-row gap-8 items-center">
+            <div class="lg:w-1/3">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6d6d49b41?auto=format&fit=crop&w=600&q=80" alt="Spa and relaxation" class="rounded-lg shadow-lg w-full object-cover">
+            </div>
+            <div class="lg:w-2/3">
+              <h2 class="text-2xl font-elegant font-semibold text-primary mb-4">Spa y relax</h2>
+              <p class="text-dark/90 mb-6">Masajes, tratamientos corporales y rituales de bienestar. Tu momento para desconectar y recargar.</p>
+              <ul class="space-y-2 text-dark/80">
+                <li>Masaje sueco — $600</li>
+                <li>Masaje profundo — $750</li>
+                <li>Exfoliación corporal — $450</li>
+                <li>Pack bienestar — desde $1,500</li>
+              </ul>
+              <a href="contact.html#booking" class="btn-outline mt-6 inline-block">Reservar este servicio</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container mx-auto px-4 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Beauty Studio" class="h-12 w-auto footer-logo"></a>
+        <div class="flex gap-6">
+          <a href="index.html" class="footer-link">Inicio</a>
+          <a href="services.html" class="footer-link">Servicios</a>
+          <a href="gallery.html" class="footer-link">Galería</a>
+          <a href="team.html" class="footer-link">Nuestro equipo</a>
+          <a href="contact.html" class="footer-link">Contacto</a>
+        </div>
+      </div>
+      <p class="text-center text-white/80 text-sm mt-8">&copy; <span id="footer-year"></span> Beauty Studio</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

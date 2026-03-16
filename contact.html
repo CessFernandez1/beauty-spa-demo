@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con Beauty Studio. Reserva cita, horarios, dirección y mapa.">
+  <title>Contacto | Beauty Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'primary': '#B0324E',
+          'accent': '#D4476E',
+          'dark': '#2C2C2C',
+          'bg-light': '#FDEBED',
+        },
+        fontFamily: { 'elegant': ['Cormorant Garamond', 'Georgia', 'serif'], 'body': ['Lato', 'sans-serif'], },
+      },
+    },
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700&family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-dark text-white/85 font-body antialiased">
+  <header id="navbar" class="navbar fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <nav class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Beauty Studio" class="h-14 md:h-16 w-auto"></a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="services.html" class="nav-link">Servicios</a></li>
+        <li><a href="gallery.html" class="nav-link">Galería</a></li>
+        <li><a href="team.html" class="nav-link">Nuestro equipo</a></li>
+        <li><a href="contact.html" class="nav-link active">Contacto</a></li>
+        <li><a href="contact.html#booking" class="btn-book">Reservar cita</a></li>
+      </ul>
+      <button id="menu-toggle" class="md:hidden p-2 text-white focus:outline-none" aria-label="Abrir menú">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu hidden md:hidden">
+      <ul class="container mx-auto px-4 py-6 space-y-4">
+        <li><a href="index.html" class="block py-2 nav-link-mobile">Inicio</a></li>
+        <li><a href="services.html" class="block py-2 nav-link-mobile">Servicios</a></li>
+        <li><a href="gallery.html" class="block py-2 nav-link-mobile">Galería</a></li>
+        <li><a href="team.html" class="block py-2 nav-link-mobile">Nuestro equipo</a></li>
+        <li><a href="contact.html" class="block py-2 nav-link-mobile active">Contacto</a></li>
+        <li><a href="contact.html#booking" class="block py-2 text-primary font-medium">Reservar cita</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="pt-24 pb-16">
+    <!-- Booking form: WhatsApp number is in main.js (config.whatsappNumber) -->
+    <section id="booking" class="section-alt-bg container mx-auto px-4 py-16 scroll-reveal">
+      <div class="max-w-2xl mx-auto">
+        <span class="section-label">Reservar</span>
+        <h1 class="section-title text-4xl md:text-5xl mb-4">Reservar cita</h1>
+        <p class="section-subtitle mb-10">Rellena el formulario y te confirmamos la cita por WhatsApp.</p>
+
+        <form id="booking-form" class="booking-form space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <label class="block">
+              <span class="form-label">Nombre</span>
+              <input type="text" name="name" required class="form-input" placeholder="Tu nombre">
+            </label>
+            <label class="block">
+              <span class="form-label">Teléfono</span>
+              <input type="tel" name="phone" required class="form-input" placeholder="+34 600 000 000">
+            </label>
+          </div>
+          <label class="block">
+            <span class="form-label">Email</span>
+            <input type="email" name="email" required class="form-input" placeholder="tu@email.com">
+          </label>
+          <label class="block">
+            <span class="form-label">Servicio</span>
+            <select name="service" required class="form-input">
+              <option value="">Elige un servicio</option>
+              <option value="Peinado y cabello">Peinado y cabello</option>
+              <option value="Uñas">Uñas</option>
+              <option value="Pestañas y cejas">Pestañas y cejas</option>
+              <option value="Tratamientos faciales">Tratamientos faciales</option>
+              <option value="Spa y relax">Spa y relax</option>
+            </select>
+          </label>
+          <label class="block">
+            <span class="form-label">Especialista preferido</span>
+            <select name="specialist" class="form-input">
+              <option value="">Cualquiera disponible</option>
+              <option value="Nombre Apellido (Cabello)">Nombre Apellido (Cabello)</option>
+              <option value="Nombre Apellido (Uñas)">Nombre Apellido (Uñas)</option>
+              <option value="Nombre Apellido (Pestañas)">Nombre Apellido (Pestañas)</option>
+              <option value="Nombre Apellido (Esteticista)">Nombre Apellido (Esteticista)</option>
+            </select>
+          </label>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <label class="block">
+              <span class="form-label">Fecha</span>
+              <input type="date" name="date" required class="form-input">
+            </label>
+            <label class="block">
+              <span class="form-label">Hora</span>
+              <input type="time" name="time" required class="form-input">
+            </label>
+          </div>
+          <label class="block">
+            <span class="form-label">Mensaje</span>
+            <textarea name="message" class="form-input min-h-[100px]" placeholder="Comentarios o preferencias..."></textarea>
+          </label>
+          <button type="submit" class="btn-primary w-full sm:w-auto">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Business hours -->
+    <section class="container mx-auto px-4 py-12 scroll-reveal">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="section-title text-2xl font-elegant font-semibold mb-6">Horario</h2>
+        <div class="space-y-2 text-white/90">
+          <p><span class="font-semibold">Lunes – Viernes</span> · 9:00 – 19:00</p>
+          <p><span class="font-semibold">Sábado</span> · 9:00 – 17:00</p>
+          <p><span class="font-semibold">Domingo</span> · Cerrado</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact info + Map -->
+    <section class="container mx-auto px-4 py-12 scroll-reveal">
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div>
+          <h2 class="section-title text-2xl font-elegant font-semibold mb-6">Dónde estamos</h2>
+          <!-- Replace address, phone, email -->
+          <p class="text-white/90 mb-2">Calle Belleza 123</p>
+          <p class="text-white/90 mb-4">Tu Ciudad</p>
+          <p class="mb-2"><a href="tel:+34123456789" class="hover:text-accent transition-colors">+34 123 456 789</a></p>
+          <p class="mb-4"><a href="mailto:hello@beautystudio.com" class="hover:text-accent transition-colors">hello@beautystudio.com</a></p>
+          <div class="flex gap-4 items-center">
+            <a href="#" class="social-link-icon text-accent hover:opacity-90" aria-label="Instagram"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+            <a href="#" class="social-link-icon text-accent hover:opacity-90" aria-label="Facebook"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="#" class="social-link-icon text-accent hover:opacity-90" aria-label="Pinterest"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></a>
+          </div>
+        </div>
+        <div class="rounded-lg overflow-hidden shadow-lg aspect-video min-h-[250px] bg-white">
+          <!-- Replace with your Google Maps embed URL -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.5!2d-3.7!3d40.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI0JzAwLjAiTiAzwrA0MicwMC4wIlc!5e0!3m2!1ses!2ses!4v1234567890"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación Beauty Studio">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container mx-auto px-4 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Beauty Studio" class="h-12 w-auto footer-logo"></a>
+        <div class="flex gap-6">
+          <a href="index.html" class="footer-link">Inicio</a>
+          <a href="services.html" class="footer-link">Servicios</a>
+          <a href="gallery.html" class="footer-link">Galería</a>
+          <a href="team.html" class="footer-link">Nuestro equipo</a>
+          <a href="contact.html" class="footer-link">Contacto</a>
+        </div>
+      </div>
+      <p class="text-center text-white/80 text-sm mt-8">&copy; <span id="footer-year"></span> Beauty Studio</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

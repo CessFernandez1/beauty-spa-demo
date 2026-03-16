@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Salón de belleza y estética. Servicios de cabello, uñas, pestañas, tratamientos faciales y spa. Reserva tu cita hoy.">
+  <meta name="keywords" content="salón de belleza, uñas, pestañas, spa, tratamientos faciales, cabello">
+  <meta name="author" content="Beauty Studio">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Beauty Studio - Belleza y autocuidado">
+  <meta property="og:description" content="Relájate. Renueva. Brilla. Servicios profesionales de belleza y bienestar.">
+  <meta property="og:type" content="website">
+  <title>Beauty Studio | Belleza y autocuidado</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#B0324E',
+            'accent': '#D4476E',
+            'dark': '#2C2C2C',
+            'bg-light': '#FDEBED',
+          },
+          fontFamily: {
+            'elegant': ['Cormorant Garamond', 'Georgia', 'serif'],
+            'body': ['Lato', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-dark text-white/85 font-body antialiased">
+  <!-- ========== NAVBAR ========== -->
+  <!-- Replace logo and links as needed -->
+  <header id="navbar" class="navbar fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <nav class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Beauty Studio" class="h-14 md:h-16 w-auto"></a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="index.html" class="nav-link active">Inicio</a></li>
+        <li><a href="services.html" class="nav-link">Servicios</a></li>
+        <li><a href="gallery.html" class="nav-link">Galería</a></li>
+        <li><a href="team.html" class="nav-link">Nuestro equipo</a></li>
+        <li><a href="contact.html" class="nav-link">Contacto</a></li>
+        <li><a href="contact.html#booking" class="btn-book">Reservar cita</a></li>
+      </ul>
+      <button id="menu-toggle" class="md:hidden p-2 text-white focus:outline-none" aria-label="Abrir menú">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu hidden md:hidden">
+      <ul class="container mx-auto px-4 py-6 space-y-4">
+        <li><a href="index.html" class="block py-2 nav-link-mobile active">Inicio</a></li>
+        <li><a href="services.html" class="block py-2 nav-link-mobile">Servicios</a></li>
+        <li><a href="gallery.html" class="block py-2 nav-link-mobile">Galería</a></li>
+        <li><a href="team.html" class="block py-2 nav-link-mobile">Nuestro equipo</a></li>
+        <li><a href="contact.html" class="block py-2 nav-link-mobile">Contacto</a></li>
+        <li><a href="contact.html#booking" class="block py-2 text-primary font-medium">Reservar cita</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO CAROUSEL ========== -->
+    <!-- Images: Unsplash. Replace with your own by changing the URLs below. -->
+    <section class="hero-carousel relative h-[70vh] min-h-[400px] overflow-hidden">
+      <div class="hero-slides">
+        <div class="hero-slide active" data-slide="0" style="background-image: url('images/hero-1-spa.jpg');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Belleza y autocuidado</h1>
+            <p class="hero-subtitle">Relájate. Renueva. Brilla.</p>
+            <div class="hero-cta">
+              <a href="contact.html#booking" class="btn-primary">Reservar cita</a>
+              <a href="services.html" class="btn-secondary">Ver servicios</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide="1" style="background-image: url('images/hero-2-unas.jpg');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Uñas y pestañas profesionales</h1>
+            <p class="hero-subtitle">Potencia tu belleza natural.</p>
+            <div class="hero-cta">
+              <a href="contact.html#booking" class="btn-primary">Reservar cita</a>
+              <a href="services.html" class="btn-secondary">Ver servicios</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide="2" style="background-image: url('images/hero-3-facial.jpg');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Spa y cuidado facial</h1>
+            <p class="hero-subtitle">Tu momento de relax.</p>
+            <div class="hero-cta">
+              <a href="contact.html#booking" class="btn-primary">Reservar cita</a>
+              <a href="services.html" class="btn-secondary">Ver servicios</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button id="hero-prev" class="hero-arrow hero-arrow-prev" aria-label="Slide anterior">‹</button>
+      <button id="hero-next" class="hero-arrow hero-arrow-next" aria-label="Slide siguiente">›</button>
+      <div class="hero-dots" id="hero-dots"></div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <!-- Replace services, descriptions and prices as needed -->
+    <section class="section-padding section-white scroll-reveal">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="section-label">Lo que ofrecemos</span>
+          <h2 class="section-title">Nuestros servicios</h2>
+          <p class="section-subtitle max-w-2xl mx-auto">De cabello a uñas, pestañas y faciales: ofrecemos tratamientos de belleza y bienestar.</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+          <a href="services.html#hair" class="service-card group">
+            <div class="service-icon">✦</div>
+            <h3 class="service-card-title">Peinado y cabello</h3>
+            <p class="service-card-desc">Cortes, color, styling y tratamientos para tu look perfecto.</p>
+            <span class="service-price">Desde $250</span>
+          </a>
+          <a href="services.html#nails" class="service-card group">
+            <div class="service-icon">◈</div>
+            <h3 class="service-card-title">Uñas</h3>
+            <p class="service-card-desc">Manicura, pedicura, uñas de gel y nail art.</p>
+            <span class="service-price">Desde $250</span>
+          </a>
+          <a href="services.html#lashes" class="service-card group">
+            <div class="service-icon">❋</div>
+            <h3 class="service-card-title">Pestañas y cejas</h3>
+            <p class="service-card-desc">Extensiones, lifting, tinte y perfilado de cejas.</p>
+            <span class="service-price">Desde $180</span>
+          </a>
+          <a href="services.html#facial" class="service-card group">
+            <div class="service-icon">◎</div>
+            <h3 class="service-card-title">Tratamientos faciales</h3>
+            <p class="service-card-desc">Limpieza, antienvejecimiento y faciales a medida.</p>
+            <span class="service-price">Desde $500</span>
+          </a>
+          <a href="services.html#spa" class="service-card group">
+            <div class="service-icon">◉</div>
+            <h3 class="service-card-title">Spa y relax</h3>
+            <p class="service-card-desc">Masajes, tratamientos corporales y rituales de bienestar.</p>
+            <span class="service-price">Desde $450</span>
+          </a>
+        </div>
+        <div class="text-center mt-12">
+          <a href="services.html" class="btn-outline">Ver todos los servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TEAM PREVIEW ========== -->
+    <!-- Replace team photos/names in team.html. Images: Unsplash (beauty professionals). -->
+    <section class="section-padding section-team-bg scroll-reveal">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="section-label">Conócenos</span>
+          <h2 class="section-title">Nuestros especialistas</h2>
+          <p class="section-subtitle max-w-2xl mx-auto">Nuestro equipo está para que te veas y te sientas mejor.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <article class="team-card group">
+            <div class="team-card-image">
+              <img src="images/equipo-estilista.jpg" alt="Estilista">
+            </div>
+            <div class="team-card-content">
+              <h3 class="team-card-name">Nombre Apellido</h3>
+              <p class="team-card-specialty">Estilista</p>
+              <p class="team-card-bio">Apasionada por crear tu look perfecto.</p>
+            </div>
+          </article>
+          <article class="team-card group">
+            <div class="team-card-image">
+              <img src="images/equipo-manicurista.jpg" alt="Manicurista">
+            </div>
+            <div class="team-card-content">
+              <h3 class="team-card-name">Nombre Apellido</h3>
+              <p class="team-card-specialty">Manicurista</p>
+              <p class="team-card-bio">Llevamos el arte a tus uñas.</p>
+            </div>
+          </article>
+          <article class="team-card group">
+            <div class="team-card-image">
+              <img src="images/equipo-pestanas.jpg" alt="Técnico de pestañas">
+            </div>
+            <div class="team-card-content">
+              <h3 class="team-card-name">Nombre Apellido</h3>
+              <p class="team-card-specialty">Técnico de pestañas</p>
+              <p class="team-card-bio">Especialista en extensiones y lifting de pestañas.</p>
+            </div>
+          </article>
+          <article class="team-card group">
+            <div class="team-card-image">
+              <img src="images/equipo-esteticista.jpg" alt="Esteticista">
+            </div>
+            <div class="team-card-content">
+              <h3 class="team-card-name">Nombre Apellido</h3>
+              <p class="team-card-specialty">Esteticista</p>
+              <p class="team-card-bio">Especialista en skincare y tratamientos faciales.</p>
+            </div>
+          </article>
+        </div>
+        <div class="text-center mt-12">
+          <a href="team.html" class="btn-outline">Conocer al equipo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <!-- Replace client names and reviews. Photos: Unsplash (client-style portraits). -->
+    <section class="section-padding section-white scroll-reveal">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="section-label">Opiniones</span>
+          <h2 class="section-title">Lo que dicen nuestras clientas</h2>
+        </div>
+        <div class="testimonials-slider-wrapper relative max-w-4xl mx-auto">
+          <div id="testimonials-track" class="testimonials-track flex transition-transform duration-500 ease-out">
+            <div class="testimonial-slide min-w-full px-4">
+              <div class="testimonial-card text-center">
+                <img src="images/testimonial-1.jpg" alt="María G. - Cliente" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                <div class="flex justify-center gap-1 text-accent mb-3 testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"La mejor experiencia de belleza que he tenido. El equipo es profesional y los resultados increíbles."</p>
+                <p class="testimonial-name mt-4 font-semibold">María G.</p>
+              </div>
+            </div>
+            <div class="testimonial-slide min-w-full px-4">
+              <div class="testimonial-card text-center">
+                <img src="images/testimonial-2.jpg" alt="Laura M. - Cliente" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                <div class="flex justify-center gap-1 text-accent mb-3 testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Siempre salgo renovada y guapa. Recomiendo mucho los tratamientos faciales."</p>
+                <p class="testimonial-name mt-4 font-semibold">Laura M.</p>
+              </div>
+            </div>
+            <div class="testimonial-slide min-w-full px-4">
+              <div class="testimonial-card text-center">
+                <img src="images/testimonial-3.jpg" alt="Sofia R. - Cliente" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                <div class="flex justify-center gap-1 text-accent mb-3 testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Mis uñas nunca habían lucido tan bien. La manicurista tiene un talento increíble."</p>
+                <p class="testimonial-name mt-4 font-semibold">Sofia R.</p>
+              </div>
+            </div>
+          </div>
+          <button id="testimonial-prev" class="testimonial-arrow testimonial-arrow-prev" aria-label="Anterior">‹</button>
+          <button id="testimonial-next" class="testimonial-arrow testimonial-arrow-next" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA + HOURS ========== -->
+    <section class="section-padding scroll-reveal">
+      <div class="container mx-auto px-4">
+        <div class="visit-block">
+          <div class="text-center mb-10">
+            <span class="section-label">Visítanos</span>
+            <h2 class="section-title">Horario y contacto</h2>
+          </div>
+          <div class="visit-row">
+            <!-- Horario -->
+            <div class="visit-col">
+              <h3 class="visit-heading">Horario</h3>
+              <p class="visit-line"><span class="visit-day">Lunes – Viernes</span> 9:00 – 19:00</p>
+              <p class="visit-line"><span class="visit-day">Sábado</span> 9:00 – 17:00</p>
+              <p class="visit-line"><span class="visit-day">Domingo</span> Cerrado</p>
+            </div>
+            <div class="visit-divider" aria-hidden="true"></div>
+            <!-- Dirección y contacto -->
+            <div class="visit-col">
+              <h3 class="visit-heading">Dirección</h3>
+              <p class="visit-text">Calle Belleza 123<br>Tu Ciudad</p>
+              <h3 class="visit-heading visit-heading-mt">Contacto</h3>
+              <p class="visit-text"><a href="tel:+34123456789" class="visit-link">+34 123 456 789</a></p>
+              <p class="visit-text"><a href="mailto:hello@beautystudio.com" class="visit-link">hello@beautystudio.com</a></p>
+            </div>
+            <div class="visit-divider" aria-hidden="true"></div>
+            <!-- CTA -->
+            <div class="visit-col visit-col-cta">
+              <p class="visit-cta-text">¿Lista para tu momento de autocuidado?</p>
+              <a href="contact.html#booking" class="btn-primary">Reservar cita</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <!-- Replace logo, links, contact info, social URLs -->
+  <footer class="footer">
+    <div class="container mx-auto px-4 py-16">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div>
+          <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Beauty Studio" class="h-12 w-auto footer-logo"></a>
+          <p class="mt-4 text-white/90 text-sm">Belleza y autocuidado en el corazón de la ciudad.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Enlaces</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="services.html" class="footer-link">Servicios</a></li>
+            <li><a href="gallery.html" class="footer-link">Galería</a></li>
+            <li><a href="team.html" class="footer-link">Nuestro equipo</a></li>
+            <li><a href="contact.html" class="footer-link">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contacto</h4>
+          <p class="text-white/90 text-sm">Calle Belleza 123</p>
+          <p class="text-white/90 text-sm">Tu Ciudad</p>
+          <p><a href="tel:+34123456789" class="footer-link">+34 123 456 789</a></p>
+          <p><a href="mailto:hello@beautystudio.com" class="footer-link">hello@beautystudio.com</a></p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Síguenos</h4>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="footer-social" aria-label="Instagram"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+            <a href="#" class="footer-social" aria-label="Facebook"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="#" class="footer-social" aria-label="Pinterest"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/20 mt-12 pt-8 text-center text-white/80 text-sm">
+        <p>&copy; <span id="footer-year"></span> Beauty Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JSON-LD Local Business (replace with your real data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Beauty Studio",
+    "description": "Salón de belleza y autocuidado. Cabello, uñas, pestañas, faciales y spa.",
+    "url": "https://www.tuweb.com",
+    "telephone": "+34123456789",
+    "email": "hello@beautystudio.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Belleza 123",
+      "addressLocality": "Tu Ciudad",
+      "addressCountry": "ES"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+    ]
+  }
+  </script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
